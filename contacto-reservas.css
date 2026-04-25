@@ -1,0 +1,35 @@
+.contacto-reservas-page { font-family: 'Poppins', sans-serif; }
+.contacto-reservas-shell { width: min(1100px, calc(100% - 32px)); margin: 0 auto; }
+.contacto-reservas-hero { padding: 72px 0 36px; background: linear-gradient(135deg, #4dd2d0 0%, #3f6f7b 100%); color: #fff; }
+.contacto-reservas-hero .eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: .8rem; margin-bottom: 12px; }
+.contacto-reservas-hero h1 { margin: 0 0 12px; font-size: clamp(2rem, 4vw, 3.5rem); }
+.contacto-reservas-hero .lead { max-width: 680px; font-size: 1.05rem; line-height: 1.6; }
+.contacto-reservas-meta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+.contacto-reservas-meta span { background: rgba(255,255,255,.18); padding: 10px 14px; border-radius: 999px; backdrop-filter: blur(6px); }
+.contacto-reservas-flow { padding: 40px 0 80px; background: #f7fbfb; }
+.contacto-reservas-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-bottom: 24px; }
+.contacto-reservas-card, .contacto-reservas-panel { background: #fff; border-radius: 20px; padding: 24px; box-shadow: 0 12px 30px rgba(0,0,0,.08); }
+.contacto-reservas-card ul { margin: 14px 0 0; padding-left: 18px; line-height: 1.7; color: #35585d; }
+.contacto-reservas-panel + .contacto-reservas-panel { margin-top: 20px; }
+.contacto-reservas-panel-header p { margin: 6px 0 0; color: #57757a; }
+.contacto-reservas-booking { display: grid; gap: 14px; margin-top: 20px; }
+.contacto-reservas-booking-step { display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 14px; background: #f3f8f8; color: #35585d; }
+.contacto-reservas-booking-step strong { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: #d9f3f2; color: #0f2f33; }
+.contacto-reservas-booking-step-active { background: rgba(77,210,208,.14); }
+.contacto-reservas-calendar { border: 1px solid #d8e5e5; border-radius: 18px; padding: 18px; background: linear-gradient(180deg, #fff, #f9fdfd); }
+.contacto-reservas-calendar-header { display: flex; justify-content: space-between; gap: 12px; font-weight: 700; margin-bottom: 14px; color: #3f6f7b; }
+.contacto-reservas-calendar-grid { display: grid; grid-template-columns: 48px repeat(3, minmax(0, 1fr)); gap: 10px; align-items: center; }
+.contacto-reservas-day { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: #3f6f7b; color: #fff; font-weight: 700; }
+.contacto-reservas-slot { padding: 12px; border-radius: 12px; background: #e8f7f7; color: #0f2f33; text-align: center; font-weight: 600; }
+.contacto-reservas-slot.disabled { background: #eef2f2; color: #99a8aa; }
+.contacto-reservas-form-grid { display: grid; gap: 14px; }
+.contacto-reservas-form-grid input, .contacto-reservas-form-grid textarea, .contacto-reservas-form-grid button { font: inherit; padding: 14px 16px; border-radius: 12px; border: 1px solid #d8e5e5; }
+.contacto-reservas-form-grid textarea { min-height: 140px; resize: vertical; }
+.contacto-reservas-form-grid button { background: #4dd2d0; color: #0f2f33; border: 0; font-weight: 700; }
+@media (max-width: 768px) { .contacto-reservas-cards { grid-template-columns: 1fr; } .contacto-reservas-calendar-grid { grid-template-columns: 36px repeat(3, minmax(0, 1fr)); } }
+
+.contacto-reservas-summary { margin-top: 18px; padding: 16px 18px; border-radius: 16px; background: #f3f8f8; }
+.contacto-reservas-summary h3 { margin: 0 0 10px; font-size: 1rem; color: #3f6f7b; }
+.contacto-reservas-summary ul { margin: 0; padding-left: 18px; line-height: 1.7; color: #35585d; }
+
+.contacto-reservas-slot button{background:transparent;border:0;width:100%;height:100%}

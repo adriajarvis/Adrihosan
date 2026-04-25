@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Adrihosan · Reservas</title>
+  <style>
+    body{margin:0;font-family:Poppins,system-ui,sans-serif;background:#f7fbfb;color:#10353a}
+    .hero{background:linear-gradient(135deg,#4dd2d0,#3f6f7b);color:#fff;padding:72px 24px}
+    .wrap{max-width:1100px;margin:0 auto}
+    h1{font-size:clamp(2rem,5vw,3.5rem);margin:8px 0 12px}
+    .lead{max-width:700px;line-height:1.6}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;padding:32px 24px}
+    .card,.panel{background:#fff;border-radius:20px;box-shadow:0 12px 30px rgba(0,0,0,.08);padding:24px}
+    .panel{margin-top:20px}
+    .flow{display:grid;grid-template-columns:1.2fr .8fr;gap:20px}
+    .step{padding:18px;border:1px solid #d8e5e5;border-radius:16px;margin-bottom:12px;background:#fff}
+    .calendar{min-height:360px;border:2px dashed #4dd2d0;border-radius:16px;display:grid;place-items:center;color:#3f6f7b;background:rgba(77,210,208,.08)}
+    .form{display:grid;gap:12px}
+    input,textarea,button{font:inherit;padding:14px 16px;border-radius:12px;border:1px solid #d8e5e5}
+    textarea{min-height:130px}
+    button{background:#4dd2d0;border:0;font-weight:700}
+    @media (max-width:900px){.flow,.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div style="text-transform:uppercase;letter-spacing:.12em;font-size:.8rem">Adrihosan · Cita previa</div>
+      <h1>Reserva tu visita al showroom o por videollamada</h1>
+      <p class="lead">Elige tipo de visita, selecciona día y hora, y cuéntanos qué quieres ver para prepararlo antes de atenderte.</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="grid">
+      <article class="card"><h2>Visita presencial</h2><p>En el showroom de Valencia. Ideal para ver materiales, comparar acabados y resolver dudas en persona.</p></article>
+      <article class="card"><h2>Visita virtual</h2><p>Videollamada con Ricardo para ver catálogo, resolver dudas y avanzar sin desplazarte.</p></article>
+    </section>
+
+    <section class="panel flow">
+      <div>
+        <h2>Tu reserva</h2>
+        <div class="step"><strong>1.</strong> Elige tipo de visita</div>
+        <div class="step"><strong>2.</strong> Selecciona fecha y hora disponibles</div>
+        <div class="step"><strong>3.</strong> Rellena tus datos</div>
+        <div class="step"><strong>4.</strong> Indica qué quieres ver</div>
+        <div class="step"><strong>5.</strong> Confirma la cita</div>
+      </div>
+      <div class="calendar">Calendario propio de disponibilidad</div>
+    </section>
+
+    <section class="panel" style="margin-bottom:40px">
+      <h2>Cuéntanos qué quieres ver</h2>
+      <form class="form">
+        <input placeholder="Nombre y apellidos">
+        <input placeholder="Email">
+        <input placeholder="Teléfono">
+        <textarea placeholder="Qué quieres ver en la visita"></textarea>
+        <button>Solicitar cita</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
